@@ -7,7 +7,7 @@ output "namespace" {
 }
 
 output "controller_image" {
-  value = "ghcr.io/gimartinb/iris-controller:${var.iris_version}"
+  value = "ghcr.io/IRIS-Security/iris-controller:${var.iris_version}"
 }
 
 output "ca_bundle" {

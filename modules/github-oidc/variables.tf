@@ -12,12 +12,12 @@ variable "tags" {
 }
 
 variable "github_org" {
-  description = "GitHub organization name. e.g. gimartinb"
+  description = "GitHub organization name. e.g. my-org"
   type        = string
 }
 
 variable "github_repo" {
-  description = "GitHub repository name. e.g. iris-sdk"
+  description = "GitHub repository name. e.g. my-repo"
   type        = string
 }
 

@@ -80,7 +80,7 @@ resource "kubernetes_deployment" "iris_controller" {
 
         container {
           name  = "iris-controller"
-          image = "ghcr.io/gimartinb/iris-controller:${var.iris_version}"
+          image = "ghcr.io/IRIS-Security/iris-controller:${var.iris_version}"
 
           port {
             container_port = 8443
